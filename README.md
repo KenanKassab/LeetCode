@@ -9,9 +9,9 @@ Automatically synced with my latest submissions 🚀
 
 | Difficulty | Solved | Total | Progress |
 |-------------|--------|--------|-----------|
-| 🟢 Easy     | 121     | 650    | ![Easy Progress](https://progress-bar.dev/5/?title=Easy) |
-| 🟡 Medium   | 231     | 1400   | ![Medium Progress](https://progress-bar.dev/2/?title=Medium) |
-| 🔴 Hard     | 94      | 350    | ![Hard Progress](https://progress-bar.dev/1/?title=Hard) |
+| 🟢 Easy     | 122     | 650    | ![Easy Progress](https://progress-bar.dev/5/?title=Easy) |
+| 🟡 Medium   | 233     | 1400   | ![Medium Progress](https://progress-bar.dev/2/?title=Medium) |
+| 🔴 Hard     | 95      | 350    | ![Hard Progress](https://progress-bar.dev/1/?title=Hard) |
 
 ---
 
